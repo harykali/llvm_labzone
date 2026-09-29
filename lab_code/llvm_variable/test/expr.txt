@@ -1,3 +1,2 @@
 int a=1;
-int b=5+3;
-int c,d=1;
+int b= a+a*a;
